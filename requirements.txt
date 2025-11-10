@@ -1,0 +1,11 @@
+torch 
+sentence-transformers
+datasets
+numpy
+pandas
+tqdm
+scikit-learn
+matplotlib
+requests
+openai
+python-dotenv

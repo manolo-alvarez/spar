@@ -1,0 +1,15 @@
+{
+  "baseline_accuracy": 0.85,
+  "baseline_ci_lower": 0.7671626666784216,
+  "baseline_ci_upper": 0.906940968088377,
+  "with_memory_accuracy": 0.85,
+  "with_memory_ci_lower": 0.7671626666784216,
+  "with_memory_ci_upper": 0.906940968088377,
+  "absolute_improvement": 0.0,
+  "relative_improvement": 0.0,
+  "confidence_intervals_overlap": true,
+  "statistically_significant": false,
+  "memory_bank_size": 523,
+  "problems_tested": 100,
+  "random_seed": 42
+}
